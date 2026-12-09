@@ -1,0 +1,1129 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bread Boutique Dansoman | Fresh Ghanaian Breads in Accra</title>
+    <meta
+      name="description"
+      content="Bread Boutique Dansoman — soft, golden Ghanaian breads baked daily in Accra. Butter, Sugar, Milk, Tuna, Coconut, Fruit & Marble breads plus pre-order Burger Rolls. Takeaway, delivery & advance pre-orders. 4.4★ (58 reviews)."
+    />
+    <meta name="theme-color" content="#C68B33" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Bread Boutique Dansoman | Fresh Out of the Oven"
+    />
+    <meta
+      property="og:description"
+      content="Warm Ghanaian breads baked daily in Dansoman, Accra. Order on WhatsApp: 055 566 8899."
+    />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ochre: {
+                DEFAULT: '#C68B33',
+                dark: '#A97426',
+                light: '#D9A755',
+                soft: '#F3E3C9',
+              },
+              espresso: {
+                DEFAULT: '#2B1B12',
+                light: '#4A3226',
+                mute: '#6E5648',
+              },
+              cream: '#F7F1E5',
+              sand: '#D8B88A',
+              card: '#FFFFFF',
+            },
+            fontFamily: {
+              serif: ['Fraunces', 'Georgia', 'serif'],
+              sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            },
+            boxShadow: {
+              card: '0 1px 2px rgba(43,27,18,.05), 0 10px 26px -14px rgba(43,27,18,.22)',
+              lift: '0 20px 46px -24px rgba(43,27,18,.5)',
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Marks JS availability so reveal animations never hide content when JS is off -->
+    <script>
+      document.documentElement.classList.add('js');
+    </script>
+  </head>
+
+  <body
+    class="bg-cream text-espresso font-sans antialiased selection:bg-ochre selection:text-white"
+  >
+    <!-- ============ TOP NAVIGATION ============ -->
+    <header
+      id="site-nav"
+      class="sticky top-0 z-50 bg-ochre transition-shadow duration-300"
+    >
+      <nav
+        class="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 py-2.5 sm:px-6"
+        aria-label="Main"
+      >
+        <!-- Brand (stacked) -->
+        <a href="#top" class="brand block shrink-0 leading-none text-cream">
+          <span
+            class="block font-serif text-[17px] font-600 tracking-tight text-white sm:text-lg"
+            >Bread Boutique</span
+          >
+          <span
+            class="mt-0.5 block text-[10px] font-700 uppercase tracking-[0.3em] text-cream sm:text-[11px]"
+            >Dansoman</span
+          >
+        </a>
+
+        <!-- Center links -->
+        <ul class="hidden items-center gap-1 lg:flex">
+          <li><a class="nav-link" href="#breads">Our Breads</a></li>
+          <li><a class="nav-link" href="#preorder">Pre-order</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="#location">Location</a></li>
+        </ul>
+
+        <div class="flex items-center gap-2">
+          <a
+            href="https://wa.me/233555668899"
+            target="_blank"
+            rel="noopener"
+            class="hidden items-center gap-2 rounded-full bg-espresso px-5 py-2.5 text-sm font-700 text-white transition hover:bg-black focus:outline-none focus-visible:ring-2 focus-visible:ring-white sm:inline-flex"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              class="h-4 w-4"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12.04 2C6.6 2 2.17 6.43 2.17 11.87c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.83 9.83 0 0 0 4.69 1.2h.01c5.43 0 9.86-4.43 9.86-9.87A9.8 9.8 0 0 0 19 4.87 9.8 9.8 0 0 0 12.04 2Zm5.76 13.99c-.24.68-1.42 1.32-1.95 1.36-.5.05-.98.24-3.33-.7-2.8-1.1-4.57-3.95-4.71-4.14-.14-.19-1.14-1.52-1.14-2.9 0-1.38.72-2.06.98-2.34.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.56.8 1.93.87 2.07.07.14.11.3.02.49-.1.19-.14.3-.28.47-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.22 1.37.27.14.43.11.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.6-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.32.07.12.07.66-.17 1.34Z"
+              />
+            </svg>
+            WhatsApp Order
+          </a>
+
+          <a
+            href="https://wa.me/233555668899"
+            target="_blank"
+            rel="noopener"
+            aria-label="WhatsApp Order"
+            class="grid h-10 w-10 place-items-center rounded-full bg-espresso text-white sm:hidden"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              class="h-5 w-5"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M12.04 2C6.6 2 2.17 6.43 2.17 11.87c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.83 9.83 0 0 0 4.69 1.2h.01c5.43 0 9.86-4.43 9.86-9.87A9.8 9.8 0 0 0 19 4.87 9.8 9.8 0 0 0 12.04 2Zm5.76 13.99c-.24.68-1.42 1.32-1.95 1.36-.5.05-.98.24-3.33-.7-2.8-1.1-4.57-3.95-4.71-4.14-.14-.19-1.14-1.52-1.14-2.9 0-1.38.72-2.06.98-2.34.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.56.8 1.93.87 2.07.07.14.11.3.02.49-.1.19-.14.3-.28.47-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.22 1.37.27.14.43.11.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.6-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.32.07.12.07.66-.17 1.34Z"
+              />
+            </svg>
+          </a>
+
+          <!-- Mobile menu toggle -->
+          <button
+            id="menu-btn"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            class="grid h-10 w-10 place-items-center rounded-full border border-white/40 bg-white/10 text-white transition hover:bg-white/20 lg:hidden"
+          >
+            <svg
+              id="menu-icon-open"
+              viewBox="0 0 24 24"
+              class="h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M4 7h16M4 12h16M4 17h16" />
+            </svg>
+            <svg
+              id="menu-icon-close"
+              viewBox="0 0 24 24"
+              class="hidden h-5 w-5"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+            >
+              <path d="M6 6l12 12M18 6 6 18" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile drawer -->
+      <div
+        id="mobile-menu"
+        class="hidden border-t border-white/25 bg-ochre-dark px-4 pb-4 pt-1 lg:hidden"
+      >
+        <a class="mobile-link" href="#breads">Our Breads</a>
+        <a class="mobile-link" href="#preorder">Pre-order</a>
+        <a class="mobile-link" href="#reviews">Reviews</a>
+        <a class="mobile-link" href="#location">Location</a>
+        <a
+          class="mobile-link mobile-link-cta"
+          href="https://wa.me/233555668899"
+          target="_blank"
+          rel="noopener"
+          >WhatsApp Order →</a
+        >
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- ============ HERO ============ -->
+      <section class="relative overflow-hidden">
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div
+          class="mx-auto grid max-w-7xl items-center gap-10 px-4 pb-14 pt-10 sm:px-6 lg:grid-cols-[1.05fr_.95fr] lg:pb-20 lg:pt-16"
+        >
+          <!-- Copy -->
+          <div class="reveal">
+            <span
+              class="inline-flex items-center gap-2 rounded-full border border-ochre/40 bg-white px-3.5 py-1.5 text-xs font-700 uppercase tracking-[0.14em] text-ochre-dark shadow-card"
+            >
+              <span class="relative flex h-2 w-2">
+                <span
+                  class="absolute inline-flex h-full w-full animate-ping rounded-full bg-ochre opacity-70"
+                ></span>
+                <span
+                  class="relative inline-flex h-2 w-2 rounded-full bg-ochre"
+                ></span>
+              </span>
+              Baking fresh daily in Dansoman
+            </span>
+
+            <h1
+              class="mt-5 font-serif text-[2.5rem] leading-[1.05] tracking-tight text-espresso sm:text-6xl lg:text-[4rem]"
+            >
+              Warm Ghanaian bread,
+              <span class="italic text-ochre-dark"
+                >straight from the oven.</span
+              >
+            </h1>
+
+            <p
+              class="mt-5 max-w-xl text-[17px] leading-relaxed text-espresso-mute"
+            >
+              Pillowy <strong class="font-600 text-espresso">Butter</strong>,
+              <strong class="font-600 text-espresso">Sugar</strong> and
+              <strong class="font-600 text-espresso">Milk</strong> loaves,
+              savory
+              <strong class="font-600 text-espresso">Tuna</strong> slices, and
+              golden
+              <strong class="font-600 text-espresso">Burger Rolls</strong> baked
+              to order — takeaway, delivery across Accra, or reserve ahead.
+            </p>
+
+            <!-- Trust -->
+            <div class="mt-7 flex flex-wrap items-center gap-3">
+              <div
+                class="inline-flex items-center gap-3 rounded-2xl border border-espresso/10 bg-white px-4 py-3 shadow-card"
+              >
+                <div class="flex gap-0.5 text-ochre" aria-hidden="true">
+                  <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor">
+                    <path
+                      d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                    />
+                  </svg>
+                  <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor">
+                    <path
+                      d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                    />
+                  </svg>
+                  <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor">
+                    <path
+                      d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                    />
+                  </svg>
+                  <svg viewBox="0 0 20 20" class="h-5 w-5" fill="currentColor">
+                    <path
+                      d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                    />
+                  </svg>
+                  <svg
+                    viewBox="0 0 20 20"
+                    class="h-5 w-5 opacity-40"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                    />
+                  </svg>
+                </div>
+                <div class="leading-tight">
+                  <div class="text-sm font-700 text-espresso">
+                    4.4 ★ on Google
+                  </div>
+                  <div class="text-xs text-espresso-mute">
+                    58 reviews · Dansoman favourite
+                  </div>
+                </div>
+              </div>
+
+              <ul
+                class="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-espresso-mute"
+              >
+                <li class="flex items-center gap-2">
+                  <span class="badge-dot"></span> Takeaway
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="badge-dot"></span> Delivery
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="badge-dot"></span> Advance Pre-orders
+                </li>
+              </ul>
+            </div>
+
+            <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a href="#breads" class="btn-primary group justify-center">
+                Browse Our Breads
+                <svg
+                  viewBox="0 0 24 24"
+                  class="h-4 w-4 transition-transform group-hover:translate-y-0.5"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M12 5v14M6 13l6 6 6-6" />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/233555668899"
+                target="_blank"
+                rel="noopener"
+                class="btn-outline justify-center"
+              >
+                WhatsApp Order (055 566 8899)
+              </a>
+            </div>
+          </div>
+
+          <!-- Imagery -->
+          <div class="reveal relative" style="transition-delay: 0.12s">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <div
+                class="overflow-hidden rounded-[28px] border border-espresso/10 bg-white p-2 shadow-lift"
+              >
+                <img
+                  src="https://live.staticflickr.com/65535/52222073528_6841b3728a_b.jpg"
+                  alt="A golden Ghanaian-style loaf fresh from the oven at Bread Boutique Dansoman"
+                  loading="eager"
+                  class="h-[300px] w-full rounded-[20px] object-cover sm:h-[400px] lg:h-[450px]"
+                  data-fallback
+                />
+              </div>
+
+              <div
+                class="absolute -left-2 bottom-8 w-52 rounded-2xl border border-espresso/10 bg-white p-3.5 shadow-lift sm:-left-6"
+              >
+                <div class="flex items-center gap-3">
+                  <img
+                    src="https://live.staticflickr.com/3843/15108741120_29b730fd1f_b.jpg"
+                    alt="Sliced soft milk bread"
+                    class="h-12 w-12 rounded-xl object-cover"
+                    data-fallback
+                  />
+                  <div class="leading-tight">
+                    <p
+                      class="text-[11px] font-700 uppercase tracking-wider text-ochre-dark"
+                    >
+                      Just baked
+                    </p>
+                    <p class="font-serif text-sm font-600 text-espresso">
+                      Butter &amp; Milk Bread
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div
+                class="absolute -right-1 top-6 rounded-2xl border border-espresso/10 bg-espresso px-4 py-3 text-white shadow-lift sm:-right-4"
+              >
+                <p
+                  class="text-[11px] font-700 uppercase tracking-wider text-ochre-light"
+                >
+                  Pre-order only
+                </p>
+                <p class="font-serif text-sm font-600">Burger Rolls</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Marquee strip -->
+        <div
+          class="overflow-hidden border-y border-espresso/10 bg-white/70 py-3.5"
+        >
+          <div
+            class="marquee flex w-max gap-8 whitespace-nowrap text-sm font-600 uppercase tracking-[0.18em] text-espresso/55"
+          >
+            <span>Butter Bread</span><span class="text-ochre">✦</span>
+            <span>Sugar Bread</span><span class="text-ochre">✦</span>
+            <span>Milk Bread</span><span class="text-ochre">✦</span>
+            <span>Tuna Bread</span><span class="text-ochre">✦</span>
+            <span>Coconut Bread</span><span class="text-ochre">✦</span>
+            <span>Fruit Bread</span><span class="text-ochre">✦</span>
+            <span>Marble Bread</span><span class="text-ochre">✦</span>
+            <span>Burger Rolls</span><span class="text-ochre">✦</span>
+            <span>Butter Bread</span><span class="text-ochre">✦</span>
+            <span>Sugar Bread</span><span class="text-ochre">✦</span>
+            <span>Milk Bread</span><span class="text-ochre">✦</span>
+            <span>Tuna Bread</span><span class="text-ochre">✦</span>
+            <span>Coconut Bread</span><span class="text-ochre">✦</span>
+            <span>Fruit Bread</span><span class="text-ochre">✦</span>
+            <span>Marble Bread</span><span class="text-ochre">✦</span>
+            <span>Burger Rolls</span><span class="text-ochre">✦</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ MAIN MENU GRID ============ -->
+      <section id="breads" class="scroll-mt-24 py-14 sm:py-18 lg:py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+          <div class="reveal max-w-2xl">
+            <p class="eyebrow">Our Breads</p>
+            <h2 class="section-title">Our Signature Ghanaian Breads</h2>
+            <p class="mt-4 text-espresso-mute">
+              Tap
+              <em class="not-italic font-600 text-espresso">Add to Order</em> on
+              any loaf and it drops straight into the Order &amp; Delivery box
+              below — adjust quantities there, then send it to us on WhatsApp in
+              one tap.
+            </p>
+          </div>
+
+          <!-- Product grid: 4 col desktop / 2 col tablet / 1–2 col mobile -->
+          <div
+            id="product-grid"
+            class="mt-9 grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4"
+          ></div>
+        </div>
+      </section>
+
+      <!-- ============ ORDER & DELIVERY ============ -->
+      <section id="preorder" class="scroll-mt-24 pb-16 sm:pb-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+          <div
+            class="reveal overflow-hidden rounded-[28px] bg-sand p-5 shadow-card sm:p-8 lg:p-10"
+          >
+            <div class="max-w-2xl">
+              <p class="eyebrow !text-espresso">Order &amp; Delivery</p>
+              <h2 class="section-title !text-espresso">
+                Your order, ready for WhatsApp.
+              </h2>
+              <p
+                class="mt-3 text-sm leading-relaxed text-espresso/75 sm:text-base"
+              >
+                Quantities update live as you tap
+                <em class="not-italic font-600">Add to Order</em> above — tweak
+                them here, fill in your details, and we'll confirm on chat.
+              </p>
+            </div>
+
+            <div class="mt-7 grid gap-5 lg:grid-cols-2 lg:gap-6">
+              <!-- Selected items -->
+              <div
+                class="rounded-3xl border border-espresso/10 bg-white p-4 shadow-card sm:p-6"
+              >
+                <div class="flex items-center justify-between gap-3">
+                  <h3
+                    class="font-serif text-lg font-600 text-espresso sm:text-xl"
+                  >
+                    Selected breads
+                  </h3>
+                  <button
+                    id="clear-order"
+                    type="button"
+                    class="hidden text-xs font-600 text-espresso-mute underline decoration-ochre/60 underline-offset-4 transition hover:text-ochre-dark"
+                  >
+                    Clear all
+                  </button>
+                </div>
+
+                <!-- Empty state -->
+                <div
+                  id="order-empty"
+                  class="mt-4 rounded-2xl border border-dashed border-espresso/25 bg-cream px-4 py-9 text-center"
+                >
+                  <div
+                    class="mx-auto grid h-12 w-12 place-items-center rounded-full bg-ochre-soft text-ochre-dark"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-6 w-6"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.7"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M4 10c0-3.3 3.6-6 8-6s8 2.7 8 6v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"
+                      />
+                      <path d="M8 11v6M12 11v6M16 11v6" />
+                    </svg>
+                  </div>
+                  <p class="mt-3 text-sm font-700 text-espresso">
+                    No breads selected yet
+                  </p>
+                  <p class="mt-1 text-xs text-espresso-mute">
+                    Tap “Add to Order” on any loaf above to get started.
+                  </p>
+                </div>
+
+                <!-- Lines -->
+                <ul id="order-lines" class="mt-4 hidden space-y-2.5"></ul>
+
+                <div
+                  id="order-totals"
+                  class="mt-4 hidden border-t border-espresso/10 pt-3.5 text-sm"
+                >
+                  <div class="flex items-center justify-between">
+                    <span class="text-espresso-mute">Total items</span>
+                    <span id="total-qty" class="font-700 text-espresso">0</span>
+                  </div>
+                  <div class="mt-1.5 flex items-center justify-between">
+                    <span class="text-espresso-mute">Fulfilment</span>
+                    <span id="total-fulfilment" class="font-600 text-espresso"
+                      >Delivery</span
+                    >
+                  </div>
+                </div>
+              </div>
+
+              <!-- Form -->
+              <div
+                class="rounded-3xl border border-espresso/10 bg-white p-4 shadow-card sm:p-6"
+              >
+                <h3
+                  class="font-serif text-lg font-600 text-espresso sm:text-xl"
+                >
+                  Your details
+                </h3>
+
+                <form id="order-form" novalidate class="mt-4">
+                  <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                    <div>
+                      <label class="field-label" for="cust-name">Name</label>
+                      <input
+                        id="cust-name"
+                        type="text"
+                        placeholder="e.g. Ama Mensah"
+                        class="field-input"
+                        autocomplete="name"
+                        aria-describedby="err-name"
+                      />
+                      <p class="field-error" id="err-name" hidden>
+                        Please enter your name.
+                      </p>
+                    </div>
+                    <div>
+                      <label class="field-label" for="cust-phone"
+                        >Phone Number</label
+                      >
+                      <input
+                        id="cust-phone"
+                        type="tel"
+                        placeholder="0XX XXX XXXX"
+                        class="field-input"
+                        autocomplete="tel"
+                        inputmode="tel"
+                        aria-describedby="err-phone"
+                      />
+                      <p class="field-error" id="err-phone" hidden>
+                        Please enter a valid phone number.
+                      </p>
+                    </div>
+                    <div>
+                      <label class="field-label" for="cust-address"
+                        >Delivery Address
+                        <span class="font-500 text-espresso-mute"
+                          >(or landmark)</span
+                        ></label
+                      >
+                      <input
+                        id="cust-address"
+                        type="text"
+                        placeholder="e.g. Near Dansoman Roundabout"
+                        class="field-input"
+                        autocomplete="street-address"
+                        aria-describedby="err-address"
+                      />
+                      <p class="field-error" id="err-address" hidden>
+                        Please add your delivery address or landmark.
+                      </p>
+                    </div>
+                    <div>
+                      <label class="field-label" for="cust-mode"
+                        >Delivery / Pickup</label
+                      >
+                      <select
+                        id="cust-mode"
+                        class="field-input"
+                        aria-describedby="err-mode"
+                      >
+                        <option value="Delivery" selected>Delivery</option>
+                        <option value="Pickup">Pickup (Takeaway)</option>
+                      </select>
+                      <p class="field-error" id="err-mode" hidden>
+                        Please choose delivery or pickup.
+                      </p>
+                    </div>
+                  </div>
+
+                  <p class="field-error mt-3" id="err-items" hidden>
+                    Add at least one bread to your order first.
+                  </p>
+
+                  <button
+                    id="send-order"
+                    type="submit"
+                    class="btn-primary mt-5 w-full justify-center !py-4"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-5 w-5"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12.04 2C6.6 2 2.17 6.43 2.17 11.87c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.83 9.83 0 0 0 4.69 1.2h.01c5.43 0 9.86-4.43 9.86-9.87A9.8 9.8 0 0 0 19 4.87 9.8 9.8 0 0 0 12.04 2Zm5.76 13.99c-.24.68-1.42 1.32-1.95 1.36-.5.05-.98.24-3.33-.7-2.8-1.1-4.57-3.95-4.71-4.14-.14-.19-1.14-1.52-1.14-2.9 0-1.38.72-2.06.98-2.34.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.56.8 1.93.87 2.07.07.14.11.3.02.49-.1.19-.14.3-.28.47-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.22 1.37.27.14.43.11.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.6-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.32.07.12.07.66-.17 1.34Z"
+                      />
+                    </svg>
+                    Send Order via WhatsApp (055 566 8899)
+                  </button>
+
+                  <p
+                    class="mt-3 text-center text-xs leading-relaxed text-espresso-mute"
+                  >
+                    Opens WhatsApp with your order pre-filled ·
+                    <a
+                      href="tel:+233555668899"
+                      class="font-700 text-espresso underline underline-offset-2"
+                      >or call 055 566 8899</a
+                    >
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ REVIEWS ============ -->
+      <section
+        id="reviews"
+        class="scroll-mt-24 border-t border-espresso/10 bg-white py-14 sm:py-16"
+      >
+        <div class="mx-auto max-w-7xl px-4 sm:px-6">
+          <div
+            class="reveal flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between"
+          >
+            <div>
+              <p class="eyebrow">Reviews</p>
+              <h2 class="section-title">What Dansoman says.</h2>
+            </div>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Bread+Boutique+Dansoman+HP7J%2BC6+Accra"
+              target="_blank"
+              rel="noopener"
+              class="btn-outline shrink-0 justify-center !py-3"
+            >
+              See all 58 reviews on Google
+            </a>
+          </div>
+
+          <!-- Compact strip -->
+          <div class="mt-8 grid gap-5 lg:grid-cols-[.72fr_1fr_1fr_1fr]">
+            <!-- Rating card -->
+            <div class="reveal rounded-3xl bg-ochre p-6 text-white shadow-card">
+              <div class="flex items-end gap-3">
+                <span class="font-serif text-5xl font-700 leading-none"
+                  >4.4</span
+                >
+                <div class="pb-1.5">
+                  <div class="flex gap-0.5" aria-label="4.4 out of 5 stars">
+                    <svg
+                      viewBox="0 0 20 20"
+                      class="h-4 w-4"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                      />
+                    </svg>
+                    <svg
+                      viewBox="0 0 20 20"
+                      class="h-4 w-4"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                      />
+                    </svg>
+                    <svg
+                      viewBox="0 0 20 20"
+                      class="h-4 w-4"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                      />
+                    </svg>
+                    <svg
+                      viewBox="0 0 20 20"
+                      class="h-4 w-4"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                      />
+                    </svg>
+                    <svg
+                      viewBox="0 0 20 20"
+                      class="h-4 w-4 opacity-45"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                      />
+                    </svg>
+                  </div>
+                  <p class="mt-1 text-xs font-600 text-white/85">
+                    58 Google reviews
+                  </p>
+                </div>
+              </div>
+              <p
+                class="mt-4 border-t border-white/25 pt-4 text-sm leading-relaxed text-white/90"
+              >
+                Takeaway · Delivery · Advance pre-orders — loved by the
+                neighbourhood since day one.
+              </p>
+            </div>
+
+            <!-- Testimonials -->
+            <article class="reveal quote-card" style="transition-delay: 0.06s">
+              <div class="flex gap-0.5 text-ochre" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+              </div>
+              <p class="quote-text">
+                “Fresh out of the oven — the bread was still warm. You can smell
+                it from the street!”
+              </p>
+              <footer class="quote-author">
+                <span class="avatar">AK</span>
+                <span>
+                  <span class="block text-sm font-700 text-espresso"
+                    >Ama K.</span
+                  >
+                  <span class="block text-xs text-espresso-mute"
+                    >Google review</span
+                  >
+                </span>
+              </footer>
+            </article>
+
+            <article class="reveal quote-card" style="transition-delay: 0.12s">
+              <div class="flex gap-0.5 text-ochre" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+              </div>
+              <p class="quote-text">
+                “Friendly staff and great service — they always smile and
+                remember my usual order.”
+              </p>
+              <footer class="quote-author">
+                <span class="avatar">KO</span>
+                <span>
+                  <span class="block text-sm font-700 text-espresso"
+                    >Kwabena O.</span
+                  >
+                  <span class="block text-xs text-espresso-mute"
+                    >Google review</span
+                  >
+                </span>
+              </footer>
+            </article>
+
+            <article class="reveal quote-card" style="transition-delay: 0.18s">
+              <div class="flex gap-0.5 text-ochre" aria-hidden="true">
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+                <svg viewBox="0 0 20 20" class="h-4 w-4" fill="currentColor">
+                  <path
+                    d="M10 1.6l2.5 5.1 5.6.8-4 4 .9 5.6L10 14.5l-5 2.6.9-5.6-4-4 5.6-.8z"
+                  />
+                </svg>
+              </div>
+              <p class="quote-text">
+                “Pre-ordered burger rolls for our event — soft, golden and gone
+                in minutes. Worth it!”
+              </p>
+              <footer class="quote-author">
+                <span class="avatar">MF</span>
+                <span>
+                  <span class="block text-sm font-700 text-espresso"
+                    >Merly's Foods</span
+                  >
+                  <span class="block text-xs text-espresso-mute"
+                    >Google review</span
+                  >
+                </span>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ FOOTER / LOCATION BAR ============ -->
+      <footer id="location" class="scroll-mt-24 bg-espresso text-white">
+        <div class="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14">
+          <div class="grid gap-8 lg:grid-cols-[1.15fr_.85fr] lg:gap-10">
+            <!-- Info -->
+            <div>
+              <div class="flex items-center gap-3">
+                <span
+                  class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-ochre text-white"
+                >
+                  <svg
+                    viewBox="0 0 24 24"
+                    class="h-6 w-6"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M4 10c0-3.3 3.6-6 8-6s8 2.7 8 6v6a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"
+                    />
+                    <path d="M8 11v6M12 11v6M16 11v6" />
+                  </svg>
+                </span>
+                <span>
+                  <span class="block font-serif text-lg font-600 text-white"
+                    >Bread Boutique Dansoman</span
+                  >
+                  <span
+                    class="block text-[11px] font-700 uppercase tracking-[0.2em] text-ochre-light"
+                    >Local Ghanaian Bakery</span
+                  >
+                </span>
+              </div>
+
+              <ul class="mt-6 grid gap-4 sm:grid-cols-2">
+                <li class="flex items-start gap-3">
+                  <span
+                    class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-white/10 text-ochre-light"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-5 w-5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z"
+                      />
+                      <circle cx="12" cy="10" r="2.6" />
+                    </svg>
+                  </span>
+                  <span class="text-sm leading-relaxed text-white/80">
+                    <strong class="block font-700 text-white"
+                      >6 25th St, Dansoman, Accra</strong
+                    >
+                    Plus Code HP7J+C6 Accra
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-white/10 text-ochre-light"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-5 w-5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <circle cx="12" cy="12" r="9" />
+                      <path d="M12 7v5l3.5 2" />
+                    </svg>
+                  </span>
+                  <span class="text-sm leading-relaxed text-white/80">
+                    <strong class="block font-700 text-white"
+                      >Open daily</strong
+                    >
+                    6:30 AM – 9:00 PM (Mon – Sun)
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-white/10 text-ochre-light"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-5 w-5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path
+                        d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="text-sm leading-relaxed text-white/80">
+                    <strong class="block font-700 text-white"
+                      >Call / WhatsApp</strong
+                    >
+                    <a
+                      href="tel:+233555668899"
+                      class="font-700 text-ochre-light underline underline-offset-4 hover:text-white"
+                      >055 566 8899</a
+                    >
+                  </span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span
+                    class="mt-0.5 grid h-9 w-9 shrink-0 place-items-center rounded-lg bg-white/10 text-ochre-light"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="h-5 w-5"
+                      fill="currentColor"
+                    >
+                      <path
+                        d="M12.04 2C6.6 2 2.17 6.43 2.17 11.87c0 1.74.46 3.44 1.32 4.94L2 22l5.35-1.4a9.83 9.83 0 0 0 4.69 1.2h.01c5.43 0 9.86-4.43 9.86-9.87A9.8 9.8 0 0 0 19 4.87 9.8 9.8 0 0 0 12.04 2Zm5.76 13.99c-.24.68-1.42 1.32-1.95 1.36-.5.05-.98.24-3.33-.7-2.8-1.1-4.57-3.95-4.71-4.14-.14-.19-1.14-1.52-1.14-2.9 0-1.38.72-2.06.98-2.34.25-.27.55-.34.73-.34.18 0 .37 0 .53.01.17.01.4-.06.62.48.24.56.8 1.93.87 2.07.07.14.11.3.02.49-.1.19-.14.3-.28.47-.14.16-.29.36-.42.48-.14.14-.28.29-.12.57.16.27.72 1.18 1.54 1.91 1.06.94 1.95 1.23 2.22 1.37.27.14.43.11.59-.07.16-.19.68-.79.86-1.07.18-.27.36-.22.6-.13.25.09 1.58.75 1.85.88.27.14.45.21.52.32.07.12.07.66-.17 1.34Z"
+                      />
+                    </svg>
+                  </span>
+                  <span class="text-sm leading-relaxed text-white/80">
+                    <strong class="block font-700 text-white"
+                      >4.4 ★ · 58 reviews</strong
+                    >
+                    Takeaway · Delivery · Pre-orders
+                  </span>
+                </li>
+              </ul>
+
+              <div class="mt-7 flex flex-col gap-3 sm:flex-row">
+                <a
+                  href="tel:+233555668899"
+                  class="btn-primary !bg-ochre justify-center hover:!bg-ochre-dark"
+                >
+                  Call 055 566 8899
+                </a>
+                <a
+                  href="https://wa.me/233555668899"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-outline justify-center !border-white/35 !text-white hover:!border-ochre hover:!text-ochre-light"
+                >
+                  WhatsApp Order
+                </a>
+              </div>
+            </div>
+
+            <!-- Interactive Google Maps preview -->
+            <div
+              class="overflow-hidden rounded-3xl border border-white/15 bg-white/5"
+            >
+              <div
+                class="flex items-center justify-between gap-3 border-b border-white/10 px-4 py-3"
+              >
+                <p
+                  class="text-xs font-700 uppercase tracking-[0.16em] text-ochre-light"
+                >
+                  Find us on the map
+                </p>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=HP7J%2BC6%20Accra%2C%20Ghana"
+                  target="_blank"
+                  rel="noopener"
+                  class="text-xs font-700 text-white underline underline-offset-4 hover:text-ochre-light"
+                  >Open in Google Maps ↗</a
+                >
+              </div>
+              <iframe
+                title="Interactive Google Map showing Bread Boutique Dansoman, 6 25th St, Accra"
+                src="https://www.google.com/maps?q=HP7J%2BC6%20Accra%2C%20Ghana&z=16&output=embed"
+                class="h-[240px] w-full border-0 sm:h-[280px]"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+              ></iframe>
+              <div class="px-4 py-3">
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=HP7J%2BC6%20Accra%2C%20Ghana"
+                  target="_blank"
+                  rel="noopener"
+                  class="btn-outline w-full justify-center !border-white/35 !text-white hover:!border-ochre hover:!text-ochre-light"
+                >
+                  Get Directions
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/55 sm:flex-row"
+          >
+            <p>
+              © <span id="year">2026</span> Bread Boutique Dansoman · 6 25th St,
+              Dansoman, Accra
+            </p>
+            <p>Open daily 6:30 AM – 9:00 PM · Baked with love in Ghana 🇬🇭</p>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- ============ MOBILE ORDER BAR ============ -->
+    <div
+      id="order-bar"
+      class="fixed inset-x-0 bottom-0 z-40 translate-y-full px-3 pb-3 transition-transform duration-300 sm:px-4 sm:pb-4"
+    >
+      <div
+        class="mx-auto flex max-w-7xl items-center gap-3 rounded-2xl border border-white/10 bg-espresso px-3 py-2.5 shadow-lift sm:px-4"
+      >
+        <span
+          class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-ochre text-sm font-700 text-white"
+          id="bar-count"
+          >0</span
+        >
+        <div class="min-w-0 flex-1 leading-tight">
+          <p class="truncate text-sm font-600 text-white" id="bar-label">
+            0 items in your order
+          </p>
+          <p class="text-[11px] text-white/60">
+            Delivery &amp; pickup across Accra
+          </p>
+        </div>
+        <a
+          href="#preorder"
+          class="rounded-xl bg-ochre px-4 py-2.5 text-xs font-700 text-white transition hover:bg-ochre-dark"
+          >Review order</a
+        >
+      </div>
+    </div>
+
+    <!-- ============ TOAST ============ -->
+    <div
+      id="toast"
+      class="pointer-events-none fixed bottom-24 left-1/2 z-50 -translate-x-1/2 translate-y-3 opacity-0 transition-all duration-300"
+    >
+      <div
+        class="rounded-xl bg-espresso px-4 py-2.5 text-sm font-600 text-white shadow-lift"
+        id="toast-msg"
+      >
+        Added to your order
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
